@@ -148,6 +148,13 @@ Dos referencias principales que definen criterios de calidad, no solo de inspira
 
 Competencia SEO de referencia para arquitectura y jerarquía de contenidos: mjcachon.com, orainti.com, clarasoteras.com, estelafranco.com, rociosantamaria.com, laikateam.com.
 
+Imágenes de inspiración visual (capturas guardadas en Drive):
+- Laika: https://drive.google.com/file/d/1RNOESgwvWsKpoUx_A0DIqJid_pQLkpYM/view?usp=drive_link
+- MJ Cachon: https://drive.google.com/file/d/1Al0YoyhLdGRd0EJRFzfzODrJTxy4MQKn/view?usp=drive_link
+- Internet República: https://drive.google.com/file/d/19txxlc-nyquvCYxHKQESR3O0aRqkbGmu/view?usp=drive_link
+- Pedro SEO: https://drive.google.com/file/d/1ScOLFAHnHuU5E2kveFr1mrw0AtjSPXEa/view?usp=drive_link
+- Natzir: https://drive.google.com/file/d/1A9TO-NiNZNkTG1eXb5cu68A9HH0Dtt2A/view?usp=drive_link
+
 ## El blog como ludoteca de contenidos
 
 El blog se concibe como una ludoteca: un lugar donde el usuario encuentra todos los "juegos" organizados (guías, recursos, ideas, tutoriales). Visualmente evoca estantería de ludoteca + tarjetas de contenido + meeple eligiendo. El tono del contenido del blog debe mantener ese registro gamificado sin forzarlo en cada artículo.
